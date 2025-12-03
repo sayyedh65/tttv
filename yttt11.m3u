@@ -1,0 +1,4 @@
+#EXTM3U
+#EXTINF:0,yttv.dpl
+#EXTVLCOPT:network-caching=3333
+https://github.com/sayyedh65/yttv/raw/refs/heads/main/yttv.dpl
